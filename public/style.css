@@ -1,0 +1,23 @@
+p {
+    color: white;
+}
+
+h1, h2, h3 {
+    color: orange;
+}
+
+nav {
+    background-color: white;
+    padding: 50px;
+    margin-top: 40px;
+    font-size: 20px;
+}
+
+body {
+    text-align: center;
+    background-color: green;
+}
+
+ul {
+    font-size: 20px;;
+}

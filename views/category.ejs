@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> <%= `${category}` %> </title> <!-- Adding category name to the title of the page-->
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <%- include("./partials/nav") %>
+
+    <% dishes.forEach((dish) => { %>
+        <h2> <%= dish.name %> </h2>
+        <ul> $<%= dish.price %> </ul>
+        <ul> <%= dish.rating === 5 ? "⭐️" : "" %> <%= dish.rating %> stars </ul>
+        <p> <%= dish.details %> </p>
+        <img src="<%= dish.imageURL %>" alt=" <%= dish.name %>"> <!-- Researched how to add images-->
+   <% }) %>
+
+</body>
+</html>
